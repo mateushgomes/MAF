@@ -1,0 +1,11 @@
+{
+  "nome": "João Silva",
+  "idade": 45,
+  "tipo_cliente": "servidor_publico",
+  "renda_mensal": 7000.00,
+  "margem_consignavel_disponivel": 1500.00,
+  "objetivo": "Reforma da residência",
+  "valor_desejado": 30000.00,
+  "prazo_desejado": 72,
+  "score_risco": "baixo"
+}

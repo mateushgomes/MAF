@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Consignado INSS",
+    "publico": "Aposentados e Pensionistas",
+    "taxa_juros_mensal": 1.66,
+    "prazo_maximo": 84,
+    "valor_minimo": 500,
+    "valor_maximo": 100000,
+    "margem_consignavel": "35%",
+    "indicacao": "Clientes que recebem benefício do INSS"
+  },
+  {
+    "nome": "Consignado Servidor Público",
+    "publico": "Servidor Público",
+    "taxa_juros_mensal": 1.80,
+    "prazo_maximo": 96,
+    "valor_minimo": 1000,
+    "valor_maximo": 200000,
+    "margem_consignavel": "35%",
+    "indicacao": "Servidores municipais, estaduais e federais"
+  },
+  {
+    "nome": "Consignado Privado",
+    "publico": "CLT Conveniado",
+    "taxa_juros_mensal": 2.20,
+    "prazo_maximo": 60,
+    "valor_minimo": 500,
+    "valor_maximo": 50000,
+    "margem_consignavel": "30%",
+    "indicacao": "Trabalhadores CLT conveniados"
+  }
+]
